@@ -112,6 +112,7 @@ import spacy
 from spacy import displacy
 
 # Load the spaCy model
+import spacy
 nlp = spacy.load("en_core_web_sm")
 
 # Use the current text from your text area
